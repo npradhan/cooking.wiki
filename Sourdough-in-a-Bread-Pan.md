@@ -21,3 +21,8 @@
 11. Place breadpan in oven and bake for 20 mins.
 12. Reduce heat to 425F and bake bread in breadpan (without dutch oven) for 5 mins (convection), or until browned.
 13. Remove from oven, remove from breadpan, and cool on a rack for at least 1 hr.
+
+# **Photos**
+![](https://github.com/npradhan/cooking/blob/master/74b9a6ff-2465-4359-86f2-473b582e0c2f.jpg)
+![](https://github.com/npradhan/cooking/blob/master/b189cd6f-531d-48fb-ad51-708fc78677cc.jpg)
+![](https://github.com/npradhan/cooking/blob/master/fee2c6ce-b229-4848-9b1b-f5087fc94ca7.jpg)
