@@ -1,7 +1,7 @@
 # **Ingredients**
 * 50g-100g Sourdough Starter (assuming 1:1 flour:water)
 * 550g Flour total, including starter. This version done with white AP flour. 
-* 358g Water total, including starter
+* 358g Water total, including starter (target of 65% hydration ratio)
 * 11g Salt (2% of flour)
 * 20g Room-temp butter
 * Standard bread pan that fits into a dutch oven
