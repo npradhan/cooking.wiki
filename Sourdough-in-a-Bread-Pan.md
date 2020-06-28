@@ -18,7 +18,7 @@
 8. Knead dough (use minimal flour) until smooth. Reform into ball and put into bowl to rise at room temp for 3 hrs.
 9. Use folding technique described here: https://youtu.be/bSYdABrPrtM?t=981 , and place in a sprayed breadpan. Cover and let rise 2-3 hrs, until almost doubled in volume.
 10. Preheat oven with dutch oven to 450F.
-11. Place breadpan in oven and bake for 20 mins.
+11. Place breadpan in Dutch oven. Optionally, add 50-100ml water to the Dutch oven, outside the bread pan, to promote a moist rise. Bake for 20 mins.
 12. Reduce heat to 425F and bake bread in breadpan (without dutch oven) for 5 mins (convection), or until browned.
 13. Remove from oven, remove from breadpan, and cool on a rack for at least 1 hr.
 
